@@ -1,0 +1,50 @@
+{
+  "status": "QUALITY_EVALUATION_CHECK_PASS",
+  "gates": {
+    "EXPERIMENT_COMPLETION": "COMPLETE",
+    "SOURCE_FREEZE": "PASS",
+    "INPUT_COMPARABILITY": "PASS",
+    "SANITY_PREFLIGHT": {
+      "A": "PASS",
+      "B": "PASS"
+    },
+    "SANITY_POSTFLIGHT": {
+      "A": "PASS",
+      "B": "PASS"
+    },
+    "QUALITY_PANEL_A": {
+      "PASS": 21,
+      "FAIL_SEMANTIC": 2,
+      "FAIL_FORMAT": 1
+    },
+    "QUALITY_PANEL_B": {
+      "PASS": 21,
+      "FAIL_SEMANTIC": 3
+    },
+    "PAIRED_REGRESSIONS": 1,
+    "CRITICAL_REGRESSIONS": 0,
+    "INCOMPLETE_CASES": 0,
+    "TECHNICAL_ERRORS": 0,
+    "REVIEW_REQUIRED": 0,
+    "GENERAL_QUALITY_EQUIVALENCE": "NOT_ESTABLISHED",
+    "QUANTIZATION_ONLY_EFFECT": "NOT_ISOLATED",
+    "LONG_CONTEXT": "NOT_EVALUATED",
+    "CONCURRENCY": "NOT_EVALUATED",
+    "MTP_DFLASH": "NOT_EVALUATED",
+    "PRODUCTION_PROMOTION": "NOT_PERFORMED",
+    "RESTORE_STATUS": {
+      "A": "PASS",
+      "B": "PASS",
+      "final_live": "PASS"
+    }
+  },
+  "paired": {
+    "BOTH_PASS": 20,
+    "A_PASS_B_FAIL": 1,
+    "BOTH_FAIL": 2,
+    "A_FAIL_B_PASS": 1
+  },
+  "regressions": [
+    "REASON-03"
+  ]
+}

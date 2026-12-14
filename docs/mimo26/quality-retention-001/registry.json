@@ -1,0 +1,54 @@
+{
+  "campaign": "QUALITY-RETENTION-001",
+  "phase": "TERMINAL_COMPLETE",
+  "updated_at": "2026-09-23T14:10:45+0200",
+  "preparation_commit": "6c32e7509db1920c2e78c985ff913c8c8d83af18",
+  "source_index_sha256": "9f60624b3a68269cae973efc239426a285b13e3c7de982dcb3f662c7b0ebf337",
+  "gates": {
+    "EXPERIMENT_COMPLETION": "COMPLETE",
+    "SOURCE_FREEZE": "PASS",
+    "INPUT_COMPARABILITY": "PASS",
+    "SANITY_PREFLIGHT": {
+      "A": "PASS",
+      "B": "PASS"
+    },
+    "SANITY_POSTFLIGHT": {
+      "A": "PASS",
+      "B": "PASS"
+    },
+    "QUALITY_PANEL_A": {
+      "PASS": 21,
+      "FAIL_SEMANTIC": 2,
+      "FAIL_FORMAT": 1
+    },
+    "QUALITY_PANEL_B": {
+      "PASS": 21,
+      "FAIL_SEMANTIC": 3
+    },
+    "PAIRED_REGRESSIONS": 1,
+    "CRITICAL_REGRESSIONS": 0,
+    "INCOMPLETE_CASES": 0,
+    "TECHNICAL_ERRORS": 0,
+    "REVIEW_REQUIRED": 0,
+    "GENERAL_QUALITY_EQUIVALENCE": "NOT_ESTABLISHED",
+    "QUANTIZATION_ONLY_EFFECT": "NOT_ISOLATED",
+    "LONG_CONTEXT": "NOT_EVALUATED",
+    "CONCURRENCY": "NOT_EVALUATED",
+    "MTP_DFLASH": "NOT_EVALUATED",
+    "PRODUCTION_PROMOTION": "NOT_PERFORMED",
+    "RESTORE_STATUS": {
+      "A": "PASS",
+      "B": "PASS",
+      "final_live": "PASS"
+    }
+  },
+  "pair_counts": {
+    "BOTH_PASS": 20,
+    "A_PASS_B_FAIL": 1,
+    "BOTH_FAIL": 2,
+    "A_FAIL_B_PASS": 1
+  },
+  "run_A": "quality-retention-001-A-mixed-001",
+  "run_B": "quality-retention-001-B-original-001",
+  "next_exact_action": "Deliver verified results and preserve all artifacts and K2. No new GPU work, retries, tuning, deployment or push authorized."
+}

@@ -1,0 +1,1851 @@
+{
+  "schema": "mimo26-perf-baseline-001-recovery-audit-v2",
+  "campaign": "PERF-BASELINE-001",
+  "audit_mode": "CPU_ONLY_RESULTS_RECOVERY_NO_REPLAY",
+  "observed_at": "2026-09-23T11:25:02.902002+02:00",
+  "gates": {
+    "CORRECTNESS_SANITY": "PASS_BOTH_PRE_POST_OUTPUT_REVALIDATED",
+    "PERFORMANCE_MEASUREMENT_COMPLETE": "PARTIAL_12_OF_12_COMPLETIONS_RECOVERED_CLIENT_METRICS_MISSING",
+    "METRICS_COMPARABLE": "PARTIAL_ENGINE_DECODE_ONLY",
+    "CACHE_VERIFIED": "PASS_ALL_12_MEASURED",
+    "SOURCE_FREEZE": "PARTIAL_ORIGINAL_A_COLLECTOR_BYTES_NOT_FOUND",
+    "QUALITY_RETENTION_VS_ORIGINAL": "NOT_EVALUATED",
+    "LONG_CONTEXT": "NOT_EVALUATED",
+    "CONCURRENCY": "NOT_EVALUATED",
+    "MTP_DFLASH": "NOT_EVALUATED",
+    "K2_RESTORE": "PASS_BOTH_HISTORICAL_AND_LIVE"
+  },
+  "arms": {
+    "A": {
+      "512": {
+        "n_scheduled": 3,
+        "n_valid_native_and_local_metrics": 3,
+        "n_valid_client_ttft": 0,
+        "output_tokens": [
+          128,
+          128,
+          128
+        ],
+        "request_ids": [
+          "measure-01-512-r1",
+          "measure-04-512-r2",
+          "measure-05-512-r3"
+        ],
+        "metrics": {
+          "request_latency_s": {
+            "n": 3,
+            "median": 10.143137703998946,
+            "min": 10.138461376001942,
+            "max": 10.167147216998274,
+            "values": [
+              10.167147216998274,
+              10.138461376001942,
+              10.143137703998946
+            ]
+          },
+          "end_to_end_output_rate_tps": {
+            "n": 3,
+            "median": 12.619369246020966,
+            "min": 12.589568860181258,
+            "max": 12.625189883642506,
+            "values": [
+              12.589568860181258,
+              12.625189883642506,
+              12.619369246020966
+            ]
+          },
+          "engine_decode_s": {
+            "n": 3,
+            "median": 6.6596459999999995,
+            "min": 6.646618,
+            "max": 6.661791,
+            "values": [
+              6.661791,
+              6.646618,
+              6.6596459999999995
+            ]
+          },
+          "engine_decode_tps": {
+            "n": 3,
+            "median": 19.070082704095686,
+            "min": 19.06394241428469,
+            "max": 19.1074618700819,
+            "values": [
+              19.06394241428469,
+              19.1074618700819,
+              19.070082704095686
+            ]
+          },
+          "native_prompt_ms": {
+            "n": 3,
+            "median": 3482.299,
+            "min": 3477.673,
+            "max": 3490.563,
+            "values": [
+              3477.673,
+              3490.563,
+              3482.299
+            ]
+          },
+          "native_prompt_tps": {
+            "n": 3,
+            "median": 147.02930449108476,
+            "min": 146.68120873337625,
+            "max": 147.22488284551193,
+            "values": [
+              147.22488284551193,
+              146.68120873337625,
+              147.02930449108476
+            ]
+          },
+          "engine_scheduled_to_first_token_s": null
+        }
+      },
+      "2048": {
+        "n_scheduled": 3,
+        "n_valid_native_and_local_metrics": 3,
+        "n_valid_client_ttft": 0,
+        "output_tokens": [
+          128,
+          128,
+          128
+        ],
+        "request_ids": [
+          "measure-02-2048-r1",
+          "measure-03-2048-r2",
+          "measure-06-2048-r3"
+        ],
+        "metrics": {
+          "request_latency_s": {
+            "n": 3,
+            "median": 20.739352561999112,
+            "min": 20.733451745996717,
+            "max": 20.760424323991174,
+            "values": [
+              20.739352561999112,
+              20.760424323991174,
+              20.733451745996717
+            ]
+          },
+          "end_to_end_output_rate_tps": {
+            "n": 3,
+            "median": 6.171841653077226,
+            "min": 6.165577254222138,
+            "max": 6.173598181726526,
+            "values": [
+              6.171841653077226,
+              6.165577254222138,
+              6.173598181726526
+            ]
+          },
+          "engine_decode_s": {
+            "n": 3,
+            "median": 6.687659,
+            "min": 6.641117,
+            "max": 6.6910810000000005,
+            "values": [
+              6.687659,
+              6.6910810000000005,
+              6.641117
+            ]
+          },
+          "engine_decode_tps": {
+            "n": 3,
+            "median": 18.99020270022739,
+            "min": 18.980490596362532,
+            "max": 19.123289049116284,
+            "values": [
+              18.99020270022739,
+              18.980490596362532,
+              19.123289049116284
+            ]
+          },
+          "native_prompt_ms": {
+            "n": 3,
+            "median": 14067.623,
+            "min": 14050.349,
+            "max": 14090.582,
+            "values": [
+              14050.349,
+              14067.623,
+              14090.582
+            ]
+          },
+          "native_prompt_tps": {
+            "n": 3,
+            "median": 145.58251952017764,
+            "min": 145.3453093704717,
+            "max": 145.76150386015323,
+            "values": [
+              145.76150386015323,
+              145.58251952017764,
+              145.3453093704717
+            ]
+          },
+          "engine_scheduled_to_first_token_s": null
+        }
+      }
+    },
+    "B": {
+      "512": {
+        "n_scheduled": 3,
+        "n_valid_native_and_local_metrics": 3,
+        "n_valid_client_ttft": 0,
+        "output_tokens": [
+          128,
+          128,
+          128
+        ],
+        "request_ids": [
+          "measure-01-512-r1",
+          "measure-04-512-r2",
+          "measure-05-512-r3"
+        ],
+        "metrics": {
+          "request_latency_s": {
+            "n": 3,
+            "median": 39.24446931100101,
+            "min": 39.19376070500584,
+            "max": 39.334681843,
+            "values": [
+              39.19376070500584,
+              39.334681843,
+              39.24446931100101
+            ]
+          },
+          "end_to_end_output_rate_tps": {
+            "n": 3,
+            "median": 3.2616060873606725,
+            "min": 3.2541257232204837,
+            "max": 3.2658259298820433,
+            "values": [
+              3.2658259298820433,
+              3.2541257232204837,
+              3.2616060873606725
+            ]
+          },
+          "engine_decode_s": {
+            "n": 3,
+            "median": 37.17010556999594,
+            "min": 37.11120166699402,
+            "max": 37.242132733998005,
+            "values": [
+              37.11120166699402,
+              37.242132733998005,
+              37.17010556999594
+            ]
+          },
+          "engine_decode_tps": {
+            "n": 3,
+            "median": 3.4167242210502518,
+            "min": 3.41011619573717,
+            "max": 3.422147338143225,
+            "values": [
+              3.422147338143225,
+              3.41011619573717,
+              3.4167242210502518
+            ]
+          },
+          "native_prompt_ms": null,
+          "native_prompt_tps": null,
+          "engine_scheduled_to_first_token_s": {
+            "n": 3,
+            "median": 2.0819669190095738,
+            "min": 2.0734793130104663,
+            "max": 2.0919602000067243,
+            "values": [
+              2.0819669190095738,
+              2.0919602000067243,
+              2.0734793130104663
+            ]
+          }
+        }
+      },
+      "2048": {
+        "n_scheduled": 3,
+        "n_valid_native_and_local_metrics": 3,
+        "n_valid_client_ttft": 0,
+        "output_tokens": [
+          128,
+          128,
+          128
+        ],
+        "request_ids": [
+          "measure-02-2048-r1",
+          "measure-03-2048-r2",
+          "measure-06-2048-r3"
+        ],
+        "metrics": {
+          "request_latency_s": {
+            "n": 3,
+            "median": 45.54729344700172,
+            "min": 45.525365601002704,
+            "max": 45.969223684995086,
+            "values": [
+              45.525365601002704,
+              45.54729344700172,
+              45.969223684995086
+            ]
+          },
+          "end_to_end_output_rate_tps": {
+            "n": 3,
+            "median": 2.8102657768005304,
+            "min": 2.784471647316088,
+            "max": 2.811619375489008,
+            "values": [
+              2.811619375489008,
+              2.8102657768005304,
+              2.784471647316088
+            ]
+          },
+          "engine_decode_s": {
+            "n": 3,
+            "median": 37.169024036003975,
+            "min": 37.167722305995994,
+            "max": 37.65636870999879,
+            "values": [
+              37.169024036003975,
+              37.167722305995994,
+              37.65636870999879
+            ]
+          },
+          "engine_decode_tps": {
+            "n": 3,
+            "median": 3.4168236399476286,
+            "min": 3.3726034758704193,
+            "max": 3.4169433078096376,
+            "values": [
+              3.4168236399476286,
+              3.4169433078096376,
+              3.3726034758704193
+            ]
+          },
+          "native_prompt_ms": null,
+          "native_prompt_tps": null,
+          "engine_scheduled_to_first_token_s": {
+            "n": 3,
+            "median": 8.355700974992942,
+            "min": 8.312089891012874,
+            "max": 8.37892848100455,
+            "values": [
+              8.355700974992942,
+              8.37892848100455,
+              8.312089891012874
+            ]
+          }
+        }
+      }
+    }
+  },
+  "run_provenance": {
+    "A": {
+      "root": "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-A-mixed-001",
+      "run_id": "perf-baseline-001-A-mixed-001",
+      "launches": 1,
+      "started_at": "2026-09-23T03:10:59+0200",
+      "restored_at": "2026-09-23T03:20:12+0200",
+      "workers": [
+        {
+          "event": "K2_QUIESCE_START",
+          "iso": "2026-09-23T03:10:59+0200",
+          "ts": 1790125859.9539447
+        },
+        {
+          "event": "RANK0_STARTED",
+          "invocation": "525e06a28fbd4e7ebd1e9141b9ec0454",
+          "iso": "2026-09-23T03:11:10+0200",
+          "ts": 1790125870.3412585
+        },
+        {
+          "event": "CLEANUP_START",
+          "iso": "2026-09-23T03:15:24+0200",
+          "ts": 1790126124.5644398
+        }
+      ],
+      "worker_identity_receipts": {
+        "rank0-unit-start.json": {
+          "ActiveState": "active",
+          "ExecMainStatus": "0",
+          "InvocationID": "525e06a28fbd4e7ebd1e9141b9ec0454",
+          "Result": "success",
+          "SubState": "running"
+        },
+        "rank1-unit-start.json": {
+          "ActiveState": "not-applicable",
+          "ExecMainStatus": "0",
+          "InvocationID": "",
+          "Result": "not-applicable",
+          "SubState": "not-applicable"
+        }
+      },
+      "cleanup": {
+        "at": "2026-09-23T03:20:12+0200",
+        "k2_state": "READY",
+        "status": "PASS"
+      },
+      "restore": {
+        "epoch": "1790126124937770144",
+        "owner": "DS41",
+        "owner_state": "RUNNING",
+        "paired_backend_http": "200",
+        "preset": "dspark-k2-gfx1151",
+        "ranks": [
+          {
+            "active": true,
+            "health_http": "200",
+            "rank": 0
+          },
+          {
+            "active": true,
+            "health_http": "200",
+            "rank": 1
+          }
+        ],
+        "reason": "",
+        "release_id": "5bdfed698ab97b6230db3fe8a7e37ff8e9b3d513",
+        "state": "READY"
+      },
+      "load_s": 114.10322526999516,
+      "sanity_pre": {
+        "status": "PASS",
+        "n": 6,
+        "finished_at": "2026-09-23T03:13:10+0200",
+        "tests": [
+          {
+            "name": "arithmetic",
+            "pass": true,
+            "reason": "PASS",
+            "text": "323",
+            "finish_reason": "stop"
+          },
+          {
+            "name": "extract",
+            "pass": true,
+            "reason": "PASS",
+            "text": "ZEBRA-4821",
+            "finish_reason": "stop"
+          },
+          {
+            "name": "json",
+            "pass": true,
+            "reason": "PASS",
+            "text": "{\"alpha\": 7, \"beta\": \"blue\"}",
+            "finish_reason": "stop"
+          },
+          {
+            "name": "italian",
+            "pass": true,
+            "reason": "PASS",
+            "text": "Cobalto",
+            "finish_reason": "stop"
+          },
+          {
+            "name": "english",
+            "pass": true,
+            "reason": "PASS",
+            "text": "Bob",
+            "finish_reason": "stop"
+          },
+          {
+            "name": "code_clamp",
+            "pass": true,
+            "reason": "PASS",
+            "text": "def clamp(x, lo, hi):\n    if x < lo:\n        return lo\n    if x > hi:\n        return hi\n    return x",
+            "finish_reason": "stop"
+          }
+        ],
+        "audit_method": "saved outputs revalidated CPU-only; no inference",
+        "token_level_trace": "NOT_PERSISTED_IN_PERFORMANCE_SANITY",
+        "adapter": "A: nonstream chat endpoint; B: offline generate; A SSE client not qualified by this suite"
+      },
+      "sanity_post": {
+        "status": "PASS",
+        "n": 6,
+        "finished_at": "2026-09-23T03:15:22+0200",
+        "tests": [
+          {
+            "name": "arithmetic",
+            "pass": true,
+            "reason": "PASS",
+            "text": "323",
+            "finish_reason": "stop"
+          },
+          {
+            "name": "extract",
+            "pass": true,
+            "reason": "PASS",
+            "text": "ZEBRA-4821",
+            "finish_reason": "stop"
+          },
+          {
+            "name": "json",
+            "pass": true,
+            "reason": "PASS",
+            "text": "{\"alpha\": 7, \"beta\": \"blue\"}",
+            "finish_reason": "stop"
+          },
+          {
+            "name": "italian",
+            "pass": true,
+            "reason": "PASS",
+            "text": "Cobalto",
+            "finish_reason": "stop"
+          },
+          {
+            "name": "english",
+            "pass": true,
+            "reason": "PASS",
+            "text": "Bob",
+            "finish_reason": "stop"
+          },
+          {
+            "name": "code_clamp",
+            "pass": true,
+            "reason": "PASS",
+            "text": "def clamp(x, lo, hi):\n    if x < lo:\n        return lo\n    if x > hi:\n        return hi\n    return x",
+            "finish_reason": "stop"
+          }
+        ],
+        "audit_method": "saved outputs revalidated CPU-only; no inference",
+        "token_level_trace": "NOT_PERSISTED_IN_PERFORMANCE_SANITY",
+        "adapter": "A: nonstream chat endpoint; B: offline generate; A SSE client not qualified by this suite"
+      },
+      "tokenizer_checks": {
+        "512": {
+          "match": true,
+          "got_count": 512,
+          "expected_count": 512
+        },
+        "2048": {
+          "match": true,
+          "got_count": 2048,
+          "expected_count": 2048
+        }
+      },
+      "frozen_sources": {
+        "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-A-mixed-001/config.json": "1c38cdfbbd8dcc606564386fe2b1fd02eec978705a7a3073077e64781988f56e",
+        "/home/funboy/StrixHaloMimo26/docs/mimo26/perf-baseline-001/workloads.json": "905e3214673560903f60a396546e0e624f9851eccaea8c3cdd369924aecad5c6",
+        "/home/funboy/StrixHaloMimo26/benchmarks/mimo26/perf_mixed_llama.py": "952c5583b5eda447862c9f803b2ecc14de6fc20a84e33bc16d03d6b2176a39c9",
+        "/home/funboy/StrixHaloMimo26/benchmarks/mimo26/perf_measure_common.py": "a580585b901d15ecf70f65adb7c2510f0983a87be21ff81ea2e437ea8839d364"
+      }
+    },
+    "B": {
+      "root": "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001",
+      "run_id": "perf-baseline-001-B-original-001",
+      "launches": 1,
+      "started_at": "2026-09-23T03:21:32+0200",
+      "restored_at": "2026-09-23T03:37:54+0200",
+      "workers": [
+        {
+          "event": "K2_QUIESCE_START",
+          "iso": "2026-09-23T03:21:32+0200",
+          "ts": 1790126492.9761236
+        },
+        {
+          "event": "RANK1_STARTED",
+          "invocation": "67314989a0164996b1fb4a285314bfc4",
+          "iso": "2026-09-23T03:21:41+0200",
+          "ts": 1790126501.8880334
+        },
+        {
+          "event": "RANK0_STARTED",
+          "invocation": "125fd73ce72940caaa2e6e6e470421ee",
+          "iso": "2026-09-23T03:21:43+0200",
+          "ts": 1790126503.904022
+        },
+        {
+          "event": "CLEANUP_START",
+          "iso": "2026-09-23T03:33:05+0200",
+          "ts": 1790127185.7760587
+        }
+      ],
+      "worker_identity_receipts": {
+        "rank0-unit-start.json": {
+          "ActiveState": "active",
+          "ExecMainStatus": "0",
+          "InvocationID": "125fd73ce72940caaa2e6e6e470421ee",
+          "Result": "success",
+          "SubState": "running"
+        },
+        "rank1-unit-start.json": {
+          "ActiveState": "active",
+          "ExecMainStatus": "0",
+          "InvocationID": "67314989a0164996b1fb4a285314bfc4",
+          "Result": "success",
+          "SubState": "running"
+        }
+      },
+      "cleanup": {
+        "at": "2026-09-23T03:37:54+0200",
+        "k2_state": "READY",
+        "status": "PASS"
+      },
+      "restore": {
+        "epoch": "1790127186526215806",
+        "owner": "DS41",
+        "owner_state": "RUNNING",
+        "paired_backend_http": "200",
+        "preset": "dspark-k2-gfx1151",
+        "ranks": [
+          {
+            "active": true,
+            "health_http": "200",
+            "rank": 0
+          },
+          {
+            "active": true,
+            "health_http": "200",
+            "rank": 1
+          }
+        ],
+        "reason": "",
+        "release_id": "5bdfed698ab97b6230db3fe8a7e37ff8e9b3d513",
+        "state": "READY"
+      },
+      "load_s": 279.73351673599973,
+      "sanity_pre": {
+        "status": "PASS",
+        "n": 6,
+        "finished_at": "2026-09-23T03:26:53+0200",
+        "tests": [
+          {
+            "name": "arithmetic",
+            "pass": true,
+            "reason": "PASS",
+            "text": "323",
+            "finish_reason": "stop"
+          },
+          {
+            "name": "extract",
+            "pass": true,
+            "reason": "PASS",
+            "text": "ZEBRA-4821",
+            "finish_reason": "stop"
+          },
+          {
+            "name": "json",
+            "pass": true,
+            "reason": "PASS",
+            "text": "{\"alpha\": 7, \"beta\": \"blue\"}",
+            "finish_reason": "stop"
+          },
+          {
+            "name": "italian",
+            "pass": true,
+            "reason": "PASS",
+            "text": "Cobalto",
+            "finish_reason": "stop"
+          },
+          {
+            "name": "english",
+            "pass": true,
+            "reason": "PASS",
+            "text": "Bob",
+            "finish_reason": "stop"
+          },
+          {
+            "name": "code_clamp",
+            "pass": true,
+            "reason": "PASS",
+            "text": "def clamp(x, lo, hi):\n    if x < lo:\n        return lo\n    if x > hi:\n        return hi\n    return x",
+            "finish_reason": "stop"
+          }
+        ],
+        "audit_method": "saved outputs revalidated CPU-only; no inference",
+        "token_level_trace": "NOT_PERSISTED_IN_PERFORMANCE_SANITY",
+        "adapter": "A: nonstream chat endpoint; B: offline generate; A SSE client not qualified by this suite"
+      },
+      "sanity_post": {
+        "status": "PASS",
+        "n": 6,
+        "finished_at": "2026-09-23T03:32:57+0200",
+        "tests": [
+          {
+            "name": "arithmetic",
+            "pass": true,
+            "reason": "PASS",
+            "text": "323",
+            "finish_reason": "stop"
+          },
+          {
+            "name": "extract",
+            "pass": true,
+            "reason": "PASS",
+            "text": "ZEBRA-4821",
+            "finish_reason": "stop"
+          },
+          {
+            "name": "json",
+            "pass": true,
+            "reason": "PASS",
+            "text": "{\"alpha\": 7, \"beta\": \"blue\"}",
+            "finish_reason": "stop"
+          },
+          {
+            "name": "italian",
+            "pass": true,
+            "reason": "PASS",
+            "text": "Cobalto",
+            "finish_reason": "stop"
+          },
+          {
+            "name": "english",
+            "pass": true,
+            "reason": "PASS",
+            "text": "Bob",
+            "finish_reason": "stop"
+          },
+          {
+            "name": "code_clamp",
+            "pass": true,
+            "reason": "PASS",
+            "text": "def clamp(x, lo, hi):\n    if x < lo:\n        return lo\n    if x > hi:\n        return hi\n    return x",
+            "finish_reason": "stop"
+          }
+        ],
+        "audit_method": "saved outputs revalidated CPU-only; no inference",
+        "token_level_trace": "NOT_PERSISTED_IN_PERFORMANCE_SANITY",
+        "adapter": "A: nonstream chat endpoint; B: offline generate; A SSE client not qualified by this suite"
+      },
+      "tokenizer_checks": {
+        "512": {
+          "rendered_match": true,
+          "template_match": true,
+          "count": 512
+        },
+        "2048": {
+          "rendered_match": true,
+          "template_match": true,
+          "count": 2048
+        }
+      },
+      "frozen_sources": {
+        "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001/config.json": "aae84cc229a0d35ca309ee93c134e5902ce4e412e205233c1033b45daf08260e",
+        "/home/funboy/StrixHaloMimo26/docs/mimo26/perf-baseline-001/workloads.json": "905e3214673560903f60a396546e0e624f9851eccaea8c3cdd369924aecad5c6",
+        "/home/funboy/StrixHaloMimo26/benchmarks/mimo26/perf_original_vllm.py": "7c6b0053ee96d32d3f11ed1d1feebe163c3d7d89adcf502fd2fa5dfbb68e8b97",
+        "/home/funboy/StrixHaloMimo26/benchmarks/mimo26/perf_measure_common.py": "a580585b901d15ecf70f65adb7c2510f0983a87be21ff81ea2e437ea8839d364",
+        "/home/funboy/StrixHaloMimo26/benchmarks/mimo26/vllm_patch.py": "eeb66fefbf1b63459e5712c031399f2d24d9ac05956c97b4e979ad03b901be72"
+      }
+    }
+  },
+  "workload_sha256": "905e3214673560903f60a396546e0e624f9851eccaea8c3cdd369924aecad5c6",
+  "comparison": {
+    "512": {
+      "engine_decode_rate_ratio_A_over_B": 5.581393601100711,
+      "request_latency_ratio": null,
+      "end_to_end_output_rate_ratio": null,
+      "reason": "HTTP terminal-event and offline generate-return boundaries differ; no common-client normalized ratio.",
+      "ttft_ratio": null,
+      "pure_prefill_ratio": null
+    },
+    "2048": {
+      "engine_decode_rate_ratio_A_over_B": 5.557852760734956,
+      "request_latency_ratio": null,
+      "end_to_end_output_rate_ratio": null,
+      "reason": "HTTP terminal-event and offline generate-return boundaries differ; no common-client normalized ratio.",
+      "ttft_ratio": null,
+      "pure_prefill_ratio": null
+    }
+  },
+  "resources": {
+    "A_NODE01": {
+      "sampling": "before/after only, 12 snapshots; not continuous or peaks",
+      "MemAvailable_bytes": {
+        "n": 12,
+        "median": 38660831232.0,
+        "min": 38584315904,
+        "max": 38819422208,
+        "values": [
+          38819422208,
+          38694043648,
+          38680895488,
+          38692761600,
+          38689792000,
+          38647201792,
+          38635872256,
+          38657056768,
+          38664605696,
+          38599626752,
+          38585311232,
+          38584315904
+        ]
+      },
+      "MemAvailable_gib": {
+        "n": 12,
+        "median": 36.00570487976074,
+        "min": 35.934444427490234,
+        "max": 36.153404235839844,
+        "values": [
+          36.153404235839844,
+          36.03663635253906,
+          36.024391174316406,
+          36.03544235229492,
+          36.032676696777344,
+          35.993011474609375,
+          35.982460021972656,
+          36.00218963623047,
+          36.009220123291016,
+          35.94870376586914,
+          35.93537139892578,
+          35.934444427490234
+        ]
+      },
+      "SwapFree_bytes": {
+        "n": 12,
+        "median": 6433529856.0,
+        "min": 6424535040,
+        "max": 6442364928,
+        "values": [
+          6424535040,
+          6426832896,
+          6426832896,
+          6433505280,
+          6433505280,
+          6433529856,
+          6433529856,
+          6442319872,
+          6442319872,
+          6442319872,
+          6442319872,
+          6442364928
+        ]
+      },
+      "SwapFree_gib": {
+        "n": 12,
+        "median": 5.991691589355469,
+        "min": 5.983314514160156,
+        "max": 5.999919891357422,
+        "values": [
+          5.983314514160156,
+          5.985454559326172,
+          5.985454559326172,
+          5.991668701171875,
+          5.991668701171875,
+          5.991691589355469,
+          5.991691589355469,
+          5.9998779296875,
+          5.9998779296875,
+          5.9998779296875,
+          5.9998779296875,
+          5.999919891357422
+        ]
+      },
+      "process_VmSwap_bytes": {
+        "n": 12,
+        "median": 0.0,
+        "min": 0,
+        "max": 0,
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "process_VmSwap_gib": {
+        "n": 12,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "gpu_edge_C": {
+        "n": 12,
+        "median": 63.0,
+        "min": 58,
+        "max": 66,
+        "values": [
+          58,
+          61,
+          60,
+          63,
+          61,
+          64,
+          63,
+          65,
+          63,
+          65,
+          63,
+          66
+        ]
+      },
+      "apu_gfx_C": {
+        "n": 12,
+        "median": 63.25,
+        "min": 58.75,
+        "max": 66.88,
+        "values": [
+          58.75,
+          61.12,
+          60.25,
+          63.0,
+          61.62,
+          64.5,
+          63.5,
+          65.0,
+          63.5,
+          65.88,
+          63.0,
+          66.88
+        ]
+      },
+      "gfx_clock_MHz": {
+        "n": 12,
+        "median": 2363.5,
+        "min": 2197,
+        "max": 2444,
+        "values": [
+          2276,
+          2444,
+          2299,
+          2419,
+          2275,
+          2426,
+          2289,
+          2439,
+          2309,
+          2428,
+          2197,
+          2418
+        ]
+      },
+      "apu_socket_W": {
+        "n": 12,
+        "median": 76.905,
+        "min": 72.11,
+        "max": 79.33,
+        "values": [
+          74.04,
+          79.25,
+          74.74,
+          78.77,
+          73.94,
+          79.33,
+          74.85,
+          79.22,
+          75.08,
+          79.19,
+          72.11,
+          78.73
+        ]
+      },
+      "request_deltas": [
+        {
+          "request": "measure-01-512-r1",
+          "input": 512,
+          "pid": 495037,
+          "major_faults": 0,
+          "read_bytes": 0
+        },
+        {
+          "request": "measure-02-2048-r1",
+          "input": 2048,
+          "pid": 495037,
+          "major_faults": 0,
+          "read_bytes": 0
+        },
+        {
+          "request": "measure-03-2048-r2",
+          "input": 2048,
+          "pid": 495037,
+          "major_faults": 0,
+          "read_bytes": 0
+        },
+        {
+          "request": "measure-04-512-r2",
+          "input": 512,
+          "pid": 495037,
+          "major_faults": 0,
+          "read_bytes": 0
+        },
+        {
+          "request": "measure-05-512-r3",
+          "input": 512,
+          "pid": 495037,
+          "major_faults": 0,
+          "read_bytes": 0
+        },
+        {
+          "request": "measure-06-2048-r3",
+          "input": 2048,
+          "pid": 495037,
+          "major_faults": 0,
+          "read_bytes": 0
+        }
+      ],
+      "total_major_faults": 0,
+      "total_read_bytes": 0,
+      "throttling": "NOT_OBSERVED_BY_THIS_COLLECTOR",
+      "interpretation": "UMA indicators overlap; no RSS/PSS/MemAvailable/GTT sum; VmSwap is not weight-swap proof."
+    },
+    "B_NODE01": {
+      "sampling": "before/after only, 12 snapshots; not continuous or peaks",
+      "MemAvailable_bytes": {
+        "n": 12,
+        "median": 38128332800.0,
+        "min": 38077038592,
+        "max": 38197690368,
+        "values": [
+          38124249088,
+          38132416512,
+          38139006976,
+          38077038592,
+          38084980736,
+          38182580224,
+          38197690368,
+          38139228160,
+          38144409600,
+          38088962048,
+          38092136448,
+          38099939328
+        ]
+      },
+      "MemAvailable_gib": {
+        "n": 12,
+        "median": 35.5097770690918,
+        "min": 35.462005615234375,
+        "max": 35.574371337890625,
+        "values": [
+          35.50597381591797,
+          35.513580322265625,
+          35.519718170166016,
+          35.462005615234375,
+          35.46940231323242,
+          35.560298919677734,
+          35.574371337890625,
+          35.51992416381836,
+          35.524749755859375,
+          35.47311019897461,
+          35.47606658935547,
+          35.483333587646484
+        ]
+      },
+      "SwapFree_bytes": {
+        "n": 12,
+        "median": 4318601216.0,
+        "min": 4316622848,
+        "max": 4321067008,
+        "values": [
+          4316622848,
+          4317663232,
+          4317663232,
+          4317884416,
+          4317884416,
+          4318601216,
+          4318601216,
+          4318695424,
+          4318695424,
+          4320862208,
+          4320862208,
+          4321067008
+        ]
+      },
+      "SwapFree_gib": {
+        "n": 12,
+        "median": 4.022010803222656,
+        "min": 4.020168304443359,
+        "max": 4.0243072509765625,
+        "values": [
+          4.020168304443359,
+          4.021137237548828,
+          4.021137237548828,
+          4.021343231201172,
+          4.021343231201172,
+          4.022010803222656,
+          4.022010803222656,
+          4.022098541259766,
+          4.022098541259766,
+          4.024116516113281,
+          4.024116516113281,
+          4.0243072509765625
+        ]
+      },
+      "process_VmSwap_bytes": {
+        "n": 12,
+        "median": 877813760.0,
+        "min": 877813760,
+        "max": 877887488,
+        "values": [
+          877887488,
+          877883392,
+          877883392,
+          877875200,
+          877875200,
+          877813760,
+          877813760,
+          877813760,
+          877813760,
+          877813760,
+          877813760,
+          877813760
+        ]
+      },
+      "process_VmSwap_gib": {
+        "n": 12,
+        "median": 0.8175277709960938,
+        "min": 0.8175277709960938,
+        "max": 0.817596435546875,
+        "values": [
+          0.817596435546875,
+          0.8175926208496094,
+          0.8175926208496094,
+          0.8175849914550781,
+          0.8175849914550781,
+          0.8175277709960938,
+          0.8175277709960938,
+          0.8175277709960938,
+          0.8175277709960938,
+          0.8175277709960938,
+          0.8175277709960938,
+          0.8175277709960938
+        ]
+      },
+      "gpu_edge_C": {
+        "n": 12,
+        "median": 60.0,
+        "min": 58,
+        "max": 62,
+        "values": [
+          58,
+          60,
+          58,
+          60,
+          59,
+          61,
+          60,
+          61,
+          60,
+          62,
+          60,
+          62
+        ]
+      },
+      "apu_gfx_C": {
+        "n": 12,
+        "median": 60.435,
+        "min": 58.38,
+        "max": 62.12,
+        "values": [
+          58.38,
+          60.25,
+          58.75,
+          60.62,
+          59.38,
+          61.12,
+          60.25,
+          61.62,
+          60.25,
+          61.62,
+          60.62,
+          62.12
+        ]
+      },
+      "gfx_clock_MHz": {
+        "n": 12,
+        "median": 2677.5,
+        "min": 2570,
+        "max": 2763,
+        "values": [
+          2579,
+          2759,
+          2605,
+          2751,
+          2573,
+          2754,
+          2586,
+          2763,
+          2599,
+          2755,
+          2570,
+          2750
+        ]
+      },
+      "apu_socket_W": {
+        "n": 12,
+        "median": 77.495,
+        "min": 72.48,
+        "max": 81.74,
+        "values": [
+          74.44,
+          75.67,
+          72.48,
+          78.65,
+          74.9,
+          78.06,
+          74.86,
+          80.53,
+          77.29,
+          81.74,
+          77.7,
+          80.62
+        ]
+      },
+      "request_deltas": [
+        {
+          "request": "measure-01-512-r1",
+          "input": 512,
+          "pid": 501093,
+          "major_faults": 0,
+          "read_bytes": 0
+        },
+        {
+          "request": "measure-02-2048-r1",
+          "input": 2048,
+          "pid": 501093,
+          "major_faults": 2,
+          "read_bytes": 8192
+        },
+        {
+          "request": "measure-03-2048-r2",
+          "input": 2048,
+          "pid": 501093,
+          "major_faults": 9,
+          "read_bytes": 73728
+        },
+        {
+          "request": "measure-04-512-r2",
+          "input": 512,
+          "pid": 501093,
+          "major_faults": 0,
+          "read_bytes": 0
+        },
+        {
+          "request": "measure-05-512-r3",
+          "input": 512,
+          "pid": 501093,
+          "major_faults": 0,
+          "read_bytes": 0
+        },
+        {
+          "request": "measure-06-2048-r3",
+          "input": 2048,
+          "pid": 501093,
+          "major_faults": 0,
+          "read_bytes": 0
+        }
+      ],
+      "total_major_faults": 11,
+      "total_read_bytes": 81920,
+      "throttling": "NOT_OBSERVED_BY_THIS_COLLECTOR",
+      "interpretation": "UMA indicators overlap; no RSS/PSS/MemAvailable/GTT sum; VmSwap is not weight-swap proof."
+    },
+    "B_NODE02": {
+      "sampling": "before/after only, 12 snapshots; not continuous or peaks",
+      "MemAvailable_bytes": {
+        "n": 12,
+        "median": 39215300608.0,
+        "min": 39189184512,
+        "max": 39233372160,
+        "values": [
+          39213293568,
+          39221067776,
+          39215046656,
+          39213752320,
+          39215554560,
+          39195029504,
+          39189184512,
+          39223595008,
+          39228092416,
+          39233372160,
+          39232090112,
+          39189860352
+        ]
+      },
+      "MemAvailable_gib": {
+        "n": 12,
+        "median": 36.5220947265625,
+        "min": 36.497772216796875,
+        "max": 36.53892517089844,
+        "values": [
+          36.520225524902344,
+          36.5274658203125,
+          36.52185821533203,
+          36.520652770996094,
+          36.52233123779297,
+          36.50321578979492,
+          36.497772216796875,
+          36.52981948852539,
+          36.53400802612305,
+          36.53892517089844,
+          36.5377311706543,
+          36.4984016418457
+        ]
+      },
+      "SwapFree_bytes": {
+        "n": 12,
+        "median": 6308143104.0,
+        "min": 6308139008,
+        "max": 6308143104,
+        "values": [
+          6308139008,
+          6308139008,
+          6308139008,
+          6308143104,
+          6308143104,
+          6308143104,
+          6308143104,
+          6308143104,
+          6308143104,
+          6308143104,
+          6308143104,
+          6308143104
+        ]
+      },
+      "SwapFree_gib": {
+        "n": 12,
+        "median": 5.874916076660156,
+        "min": 5.874912261962891,
+        "max": 5.874916076660156,
+        "values": [
+          5.874912261962891,
+          5.874912261962891,
+          5.874912261962891,
+          5.874916076660156,
+          5.874916076660156,
+          5.874916076660156,
+          5.874916076660156,
+          5.874916076660156,
+          5.874916076660156,
+          5.874916076660156,
+          5.874916076660156,
+          5.874916076660156
+        ]
+      },
+      "process_VmSwap_bytes": {
+        "n": 12,
+        "median": 898908160.0,
+        "min": 898908160,
+        "max": 898965504,
+        "values": [
+          898965504,
+          898965504,
+          898965504,
+          898965504,
+          898965504,
+          898908160,
+          898908160,
+          898908160,
+          898908160,
+          898908160,
+          898908160,
+          898908160
+        ]
+      },
+      "process_VmSwap_gib": {
+        "n": 12,
+        "median": 0.8371734619140625,
+        "min": 0.8371734619140625,
+        "max": 0.8372268676757812,
+        "values": [
+          0.8372268676757812,
+          0.8372268676757812,
+          0.8372268676757812,
+          0.8372268676757812,
+          0.8372268676757812,
+          0.8371734619140625,
+          0.8371734619140625,
+          0.8371734619140625,
+          0.8371734619140625,
+          0.8371734619140625,
+          0.8371734619140625,
+          0.8371734619140625
+        ]
+      },
+      "gpu_edge_C": {
+        "n": 12,
+        "median": 61.5,
+        "min": 60,
+        "max": 63,
+        "values": [
+          60,
+          62,
+          60,
+          62,
+          61,
+          63,
+          61,
+          63,
+          61,
+          62,
+          60,
+          63
+        ]
+      },
+      "apu_gfx_C": {
+        "n": 12,
+        "median": 62.12,
+        "min": 60.62,
+        "max": 63.62,
+        "values": [
+          60.62,
+          62.62,
+          60.62,
+          62.62,
+          61.62,
+          63.62,
+          62.12,
+          63.12,
+          61.62,
+          62.12,
+          60.62,
+          63.12
+        ]
+      },
+      "gfx_clock_MHz": {
+        "n": 12,
+        "median": 2678.0,
+        "min": 2512,
+        "max": 2767,
+        "values": [
+          2607,
+          2749,
+          2512,
+          2764,
+          2604,
+          2767,
+          2604,
+          2758,
+          2597,
+          2760,
+          2578,
+          2766
+        ]
+      },
+      "apu_socket_W": {
+        "n": 12,
+        "median": 79.285,
+        "min": 76.48,
+        "max": 81.96,
+        "values": [
+          78.81,
+          81.8,
+          76.5,
+          79.76,
+          76.48,
+          81.96,
+          78.31,
+          81.96,
+          78.69,
+          81.2,
+          77.08,
+          80.16
+        ]
+      },
+      "request_deltas": [
+        {
+          "request": "measure-01-512-r1",
+          "input": 512,
+          "pid": 567520,
+          "major_faults": 0,
+          "read_bytes": 0
+        },
+        {
+          "request": "measure-02-2048-r1",
+          "input": 2048,
+          "pid": 567520,
+          "major_faults": 0,
+          "read_bytes": 0
+        },
+        {
+          "request": "measure-03-2048-r2",
+          "input": 2048,
+          "pid": 567520,
+          "major_faults": 7,
+          "read_bytes": 73728
+        },
+        {
+          "request": "measure-04-512-r2",
+          "input": 512,
+          "pid": 567520,
+          "major_faults": 0,
+          "read_bytes": 0
+        },
+        {
+          "request": "measure-05-512-r3",
+          "input": 512,
+          "pid": 567520,
+          "major_faults": 0,
+          "read_bytes": 0
+        },
+        {
+          "request": "measure-06-2048-r3",
+          "input": 2048,
+          "pid": 567520,
+          "major_faults": 0,
+          "read_bytes": 0
+        }
+      ],
+      "total_major_faults": 7,
+      "total_read_bytes": 73728,
+      "throttling": "NOT_OBSERVED_BY_THIS_COLLECTOR",
+      "interpretation": "UMA indicators overlap; no RSS/PSS/MemAvailable/GTT sum; VmSwap is not weight-swap proof."
+    }
+  },
+  "source_recovery": {
+    "common_sha256": "a580585b901d15ecf70f65adb7c2510f0983a87be21ff81ea2e437ea8839d364",
+    "common_recovered_from": "02-EVO-X3:/home/funboy/perf_measure_common.py",
+    "A_original_expected_sha256": "952c5583b5eda447862c9f803b2ecc14de6fc20a84e33bc16d03d6b2176a39c9",
+    "A_original_source": "NOT_FOUND",
+    "A_search_scope": "actual project scripts, run/evidence roots, first tracked Git version, bounded NODE01 /tmp and home names; no byte-identical copy found",
+    "source_reconstruction": "NOT_ATTEMPTED",
+    "B_original_sha256": "7c6b0053ee96d32d3f11ed1d1feebe163c3d7d89adcf502fd2fa5dfbb68e8b97",
+    "patch_sha256": "eeb66fefbf1b63459e5712c031399f2d24d9ac05956c97b4e979ad03b901be72"
+  },
+  "errata": {
+    "principal_memory": {
+      "source": "/home/funboy/.local/state/strixhalomimo26/windows/mixed-single-correctness-002/load.json",
+      "finished_at": "2026-09-22T19:22:24+0200",
+      "before_bytes": 127883239424,
+      "after_bytes": 39059042304,
+      "delta_bytes": 88824197120,
+      "before_gib": 119.10054779052734,
+      "after_gib": 36.37656784057617,
+      "delta_gib": 82.72397994995117
+    },
+    "confirmation": {
+      "run": "mixed-tp1-llama-sanity-001",
+      "runtime_commit": "97845c4f1ffae096d22ad772df396550f9f78306",
+      "prompt_tps": 57.02004473880432,
+      "decode_tps": 20.24988356316951,
+      "after_bytes": 39244845056,
+      "after_gib": 36.54961013793945,
+      "before_119_33901977539062_gib_provenance": "UNRESOLVED_NO_RAW_RECEIPT_FOUND",
+      "delta_82_78940963745117_gib_provenance": "UNRESOLVED_NO_RAW_RECEIPT_FOUND"
+    },
+    "principal_performance_before_campaign": "NOT_MEASURED",
+    "SSE_cause": "progress chunks ARE tagged prompt_progress; recovered collector appended progress but fell through and counted tokens; tokens_cached is final slot context, not reused prefill.",
+    "legacy_raw_results": "root raw-results.jsonl retained as previous derivative; not current canonical dataset"
+  },
+  "live_reconciliation": {
+    "observed_at": "2026-09-23T11:25:02.902002+02:00",
+    "controller": "/home/funboy/.local/share/haloclu-ds41/releases/k2-prefill-5bdfed6/runtime/ds41/serve-controller.sh",
+    "controller_status": {
+      "state": "READY",
+      "preset": "dspark-k2-gfx1151",
+      "release_id": "5bdfed698ab97b6230db3fe8a7e37ff8e9b3d513",
+      "owner": "DS41",
+      "owner_state": "RUNNING",
+      "epoch": "1790127186526215806",
+      "reason": "",
+      "ranks": [
+        {
+          "rank": 0,
+          "active": true,
+          "health_http": "200"
+        },
+        {
+          "rank": 1,
+          "active": true,
+          "health_http": "200"
+        }
+      ],
+      "paired_backend_http": "200"
+    },
+    "owner": {
+      "owner": "DS41",
+      "state": "RUNNING",
+      "epoch": "1790127186526215806",
+      "updated": "2026-09-23T01:33:07Z",
+      "ranks": {
+        "0": {
+          "unit": "ds41-rank0.service",
+          "invocation_id": "33434044db6a425daf6ad59583f4c983"
+        },
+        "1": {
+          "unit": "ds41-rank1.service",
+          "invocation_id": "3825ea5966684a5b86bd7307cb632878"
+        }
+      }
+    },
+    "mimo_process_candidates": {
+      "NODE01": [],
+      "NODE02": []
+    },
+    "matching_lock_holders": [],
+    "lock_method": "lslocks read-only; did not acquire/unlink lock",
+    "peer_rank1_raw": {
+      "source": "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001/rank1-raw-results.jsonl",
+      "sha256": "d260bc4835a5914d2a78685d3008a074bc62c03668634b0f520d10cf4f2f36de",
+      "matches_local_copy": true
+    },
+    "no_inference_or_service_transition": true
+  },
+  "verified_copies": [
+    {
+      "copy": "/home/funboy/StrixHaloMimo26/docs/mimo26/perf-baseline-001/evidence/A/arm-result.json",
+      "source": "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-A-mixed-001/arm-result.json",
+      "sha256": "906b08e6bc3b81e15e770074f101227007637b46e831ea69976d76a723e1a7ba"
+    },
+    {
+      "copy": "/home/funboy/StrixHaloMimo26/docs/mimo26/perf-baseline-001/evidence/A/config.json",
+      "source": "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-A-mixed-001/config.json",
+      "sha256": "1c38cdfbbd8dcc606564386fe2b1fd02eec978705a7a3073077e64781988f56e"
+    },
+    {
+      "copy": "/home/funboy/StrixHaloMimo26/docs/mimo26/perf-baseline-001/evidence/A/events.jsonl",
+      "source": "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-A-mixed-001/events.jsonl",
+      "sha256": "d955731425e0e99f8b6a3d0722121c8c7a2d5fb1bcb0eff267095353ffb996f3"
+    },
+    {
+      "copy": "/home/funboy/StrixHaloMimo26/docs/mimo26/perf-baseline-001/evidence/A/frozen-SHA256SUMS",
+      "source": "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-A-mixed-001/frozen-SHA256SUMS",
+      "sha256": "e8d5891222ed58b2b87d3884bbfd7319583b50248c4f9f22368792e2527103d3"
+    },
+    {
+      "copy": "/home/funboy/StrixHaloMimo26/docs/mimo26/perf-baseline-001/evidence/A/load.json",
+      "source": "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-A-mixed-001/load.json",
+      "sha256": "1b39ff99f0689b0d50c914437bf2410493cfd65d108d9fbfe52cffcff0dd76c1"
+    },
+    {
+      "copy": "/home/funboy/StrixHaloMimo26/docs/mimo26/perf-baseline-001/evidence/A/quality.json",
+      "source": "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-A-mixed-001/quality.json",
+      "sha256": "d5df290df203a7bc137bbc64710a95d0a93a1f3411bcc15be4a725d8533fed76"
+    },
+    {
+      "copy": "/home/funboy/StrixHaloMimo26/docs/mimo26/perf-baseline-001/evidence/A/raw-results.jsonl",
+      "source": "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-A-mixed-001/raw-results.jsonl",
+      "sha256": "3876a89646246a2938ff27733de6d9085e0f561bcd5d31a356553f74108f83ab"
+    },
+    {
+      "copy": "/home/funboy/StrixHaloMimo26/docs/mimo26/perf-baseline-001/evidence/A/warmups.json",
+      "source": "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-A-mixed-001/warmups.json",
+      "sha256": "ab785b3ad5eeea981d438af26d306ece13f459931d20dce425e3ef7fece795e9"
+    },
+    {
+      "copy": "/home/funboy/StrixHaloMimo26/docs/mimo26/perf-baseline-001/evidence/A-mixed/config.json",
+      "source": "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-A-mixed-001/config.json",
+      "sha256": "1c38cdfbbd8dcc606564386fe2b1fd02eec978705a7a3073077e64781988f56e"
+    },
+    {
+      "copy": "/home/funboy/StrixHaloMimo26/docs/mimo26/perf-baseline-001/evidence/A-mixed/events.jsonl",
+      "source": "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-A-mixed-001/events.jsonl",
+      "sha256": "d955731425e0e99f8b6a3d0722121c8c7a2d5fb1bcb0eff267095353ffb996f3"
+    },
+    {
+      "copy": "/home/funboy/StrixHaloMimo26/docs/mimo26/perf-baseline-001/evidence/A-mixed/k2-after.json",
+      "source": "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-A-mixed-001/k2-after.json",
+      "sha256": "392097a6c7a88fe93a22a0c68203989dc3c9ec4d145ced98fb2373df2cbd465f"
+    },
+    {
+      "copy": "/home/funboy/StrixHaloMimo26/docs/mimo26/perf-baseline-001/evidence/A-mixed/k2-before.json",
+      "source": "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-A-mixed-001/k2-before.json",
+      "sha256": "4a70b9d00192d348fd94b7aa398b142ffb6b2cd708b77a3d55e0580fb3628964"
+    },
+    {
+      "copy": "/home/funboy/StrixHaloMimo26/docs/mimo26/perf-baseline-001/evidence/A-mixed/load.json",
+      "source": "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-A-mixed-001/load.json",
+      "sha256": "1b39ff99f0689b0d50c914437bf2410493cfd65d108d9fbfe52cffcff0dd76c1"
+    },
+    {
+      "copy": "/home/funboy/StrixHaloMimo26/docs/mimo26/perf-baseline-001/evidence/A-mixed/quality.json",
+      "source": "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-A-mixed-001/quality.json",
+      "sha256": "d5df290df203a7bc137bbc64710a95d0a93a1f3411bcc15be4a725d8533fed76"
+    },
+    {
+      "copy": "/home/funboy/StrixHaloMimo26/docs/mimo26/perf-baseline-001/evidence/A-mixed/raw-source.jsonl",
+      "source": "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-A-mixed-001/raw-results.jsonl",
+      "sha256": "3876a89646246a2938ff27733de6d9085e0f561bcd5d31a356553f74108f83ab"
+    },
+    {
+      "copy": "/home/funboy/StrixHaloMimo26/docs/mimo26/perf-baseline-001/evidence/A-mixed/result.json",
+      "source": "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-A-mixed-001/result.json",
+      "sha256": "8d0ed65d8204386522c06b50262324533eb83393ec16435a4a9778b8d8c877f1"
+    },
+    {
+      "copy": "/home/funboy/StrixHaloMimo26/docs/mimo26/perf-baseline-001/evidence/A-mixed/sanity-post.json",
+      "source": "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-A-mixed-001/sanity-post.json",
+      "sha256": "2531ba80597f9ebd04c3a6c8ef17dfdc3d043959e0f53999b8dd22592d683b76"
+    },
+    {
+      "copy": "/home/funboy/StrixHaloMimo26/docs/mimo26/perf-baseline-001/evidence/A-mixed/sanity-pre.json",
+      "source": "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-A-mixed-001/sanity-pre.json",
+      "sha256": "ba0f6075b09e1a3d26e568a15053fcdcd3be625bb050c2101a975feb4ee3be30"
+    },
+    {
+      "copy": "/home/funboy/StrixHaloMimo26/docs/mimo26/perf-baseline-001/evidence/A-mixed/warmups.json",
+      "source": "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-A-mixed-001/warmups.json",
+      "sha256": "ab785b3ad5eeea981d438af26d306ece13f459931d20dce425e3ef7fece795e9"
+    },
+    {
+      "copy": "/home/funboy/StrixHaloMimo26/docs/mimo26/perf-baseline-001/evidence/B/arm-result.json",
+      "source": "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001/arm-result.json",
+      "sha256": "7ecbc7c57b4e3eba1ee648aa4ca49fad78327975121ff78aa8c84ae612d5cf14"
+    },
+    {
+      "copy": "/home/funboy/StrixHaloMimo26/docs/mimo26/perf-baseline-001/evidence/B/config.json",
+      "source": "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001/config.json",
+      "sha256": "aae84cc229a0d35ca309ee93c134e5902ce4e412e205233c1033b45daf08260e"
+    },
+    {
+      "copy": "/home/funboy/StrixHaloMimo26/docs/mimo26/perf-baseline-001/evidence/B/events.jsonl",
+      "source": "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001/events.jsonl",
+      "sha256": "1640e19a8de763e8a879845f561f10920f7b2424f2b6ab74bf9c915c021cf598"
+    },
+    {
+      "copy": "/home/funboy/StrixHaloMimo26/docs/mimo26/perf-baseline-001/evidence/B/frozen-SHA256SUMS",
+      "source": "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001/frozen-SHA256SUMS",
+      "sha256": "0635895ae352cd712ab02b5072265ccbd163a85ea62469855eac5399bd0568e5"
+    },
+    {
+      "copy": "/home/funboy/StrixHaloMimo26/docs/mimo26/perf-baseline-001/evidence/B/load.json",
+      "source": "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001/load.json",
+      "sha256": "3d977ecb32f2f3b06d83513b34325bb1333ebc717a83df1fb17650c2748308eb"
+    },
+    {
+      "copy": "/home/funboy/StrixHaloMimo26/docs/mimo26/perf-baseline-001/evidence/B/quality.json",
+      "source": "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001/quality.json",
+      "sha256": "a0bdc5beeb316f38485a6aec0cb2992f26ce3a20e683c9b8485d27fa073c65de"
+    },
+    {
+      "copy": "/home/funboy/StrixHaloMimo26/docs/mimo26/perf-baseline-001/evidence/B/raw-results.jsonl",
+      "source": "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001/raw-results.jsonl",
+      "sha256": "285d7850bcb63ab2a4d845f257e1b9f036d12a4093cf806e3a6f699c15a60e0e"
+    },
+    {
+      "copy": "/home/funboy/StrixHaloMimo26/docs/mimo26/perf-baseline-001/evidence/B/warmups.json",
+      "source": "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001/warmups.json",
+      "sha256": "a4dde9524d3a3d4a243d2c6c7bf0192e04648f07dec529e41e54ba22af3ba9ab"
+    },
+    {
+      "copy": "/home/funboy/StrixHaloMimo26/docs/mimo26/perf-baseline-001/evidence/B-original/config.json",
+      "source": "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001/config.json",
+      "sha256": "aae84cc229a0d35ca309ee93c134e5902ce4e412e205233c1033b45daf08260e"
+    },
+    {
+      "copy": "/home/funboy/StrixHaloMimo26/docs/mimo26/perf-baseline-001/evidence/B-original/events.jsonl",
+      "source": "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001/events.jsonl",
+      "sha256": "1640e19a8de763e8a879845f561f10920f7b2424f2b6ab74bf9c915c021cf598"
+    },
+    {
+      "copy": "/home/funboy/StrixHaloMimo26/docs/mimo26/perf-baseline-001/evidence/B-original/k2-after.json",
+      "source": "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001/k2-after.json",
+      "sha256": "afd9219dc0505b120bcbb5001e5824d0934806fce1ecbd24a5a737cec484df53"
+    },
+    {
+      "copy": "/home/funboy/StrixHaloMimo26/docs/mimo26/perf-baseline-001/evidence/B-original/k2-before.json",
+      "source": "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001/k2-before.json",
+      "sha256": "392097a6c7a88fe93a22a0c68203989dc3c9ec4d145ced98fb2373df2cbd465f"
+    },
+    {
+      "copy": "/home/funboy/StrixHaloMimo26/docs/mimo26/perf-baseline-001/evidence/B-original/load.json",
+      "source": "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001/load.json",
+      "sha256": "3d977ecb32f2f3b06d83513b34325bb1333ebc717a83df1fb17650c2748308eb"
+    },
+    {
+      "copy": "/home/funboy/StrixHaloMimo26/docs/mimo26/perf-baseline-001/evidence/B-original/quality.json",
+      "source": "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001/quality.json",
+      "sha256": "a0bdc5beeb316f38485a6aec0cb2992f26ce3a20e683c9b8485d27fa073c65de"
+    },
+    {
+      "copy": "/home/funboy/StrixHaloMimo26/docs/mimo26/perf-baseline-001/evidence/B-original/rank0-raw-source.jsonl",
+      "source": "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001/rank0-raw-results.jsonl",
+      "sha256": "285d7850bcb63ab2a4d845f257e1b9f036d12a4093cf806e3a6f699c15a60e0e"
+    },
+    {
+      "copy": "/home/funboy/StrixHaloMimo26/docs/mimo26/perf-baseline-001/evidence/B-original/result.json",
+      "source": "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001/result.json",
+      "sha256": "2dc919c9cee02c71e42861ae01233ac32023e4f541758701e25b42aa1c9a060e"
+    },
+    {
+      "copy": "/home/funboy/StrixHaloMimo26/docs/mimo26/perf-baseline-001/evidence/B-original/sanity-post.json",
+      "source": "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001/sanity-post.json",
+      "sha256": "b25312d81dbf03e5e5ef9aef3ac1b0f1fda1eefcc76476e143062bb8427dcc47"
+    },
+    {
+      "copy": "/home/funboy/StrixHaloMimo26/docs/mimo26/perf-baseline-001/evidence/B-original/sanity-pre.json",
+      "source": "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001/sanity-pre.json",
+      "sha256": "52f68730528d62c4538cb2dddba819fb0ad0aa63370d44bb2d26a4edeeeffa26"
+    },
+    {
+      "copy": "/home/funboy/StrixHaloMimo26/docs/mimo26/perf-baseline-001/evidence/B-original/warmups.json",
+      "source": "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001/warmups.json",
+      "sha256": "a4dde9524d3a3d4a243d2c6c7bf0192e04648f07dec529e41e54ba22af3ba9ab"
+    }
+  ],
+  "source_inventory": {
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-A-mixed-001/arm-result.json": "906b08e6bc3b81e15e770074f101227007637b46e831ea69976d76a723e1a7ba",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-A-mixed-001/config.json": "1c38cdfbbd8dcc606564386fe2b1fd02eec978705a7a3073077e64781988f56e",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-A-mixed-001/events.jsonl": "d955731425e0e99f8b6a3d0722121c8c7a2d5fb1bcb0eff267095353ffb996f3",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-A-mixed-001/frozen-SHA256SUMS": "e8d5891222ed58b2b87d3884bbfd7319583b50248c4f9f22368792e2527103d3",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-A-mixed-001/k2-after.json": "392097a6c7a88fe93a22a0c68203989dc3c9ec4d145ced98fb2373df2cbd465f",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-A-mixed-001/k2-before.json": "4a70b9d00192d348fd94b7aa398b142ffb6b2cd708b77a3d55e0580fb3628964",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-A-mixed-001/k2-off-status.json": "7e4f75f1244a42ea07696ca6912f5acf270315a13494088ada58cbf947136265",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-A-mixed-001/k2-off.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-A-mixed-001/k2-off.stdout": "797d3627db60fec6db8d3a00a5f71c62423149dbe08b9b68acf69d607047c224",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-A-mixed-001/k2-prelaunch.json": "ee227957e0c7e52a03ee112bb4eccfa6c7b3e1b2bd35d6eb1efddac210b00989",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-A-mixed-001/launch-count.txt": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-A-mixed-001/load.json": "1b39ff99f0689b0d50c914437bf2410493cfd65d108d9fbfe52cffcff0dd76c1",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-A-mixed-001/quality.json": "d5df290df203a7bc137bbc64710a95d0a93a1f3411bcc15be4a725d8533fed76",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-A-mixed-001/rank0-start.txt": "77197189d5933b9be25e826902f85bb0bc9f34a26bd23c55a0f657b0be10719e",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-A-mixed-001/rank0-unit-final.json": "f6cfe01204945ff9b930098996c69186a2ba6617d17756e2a7295a7f5e259cff",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-A-mixed-001/rank0-unit-start.json": "acd760f05ab5431ec74464a60c4bd659e925affca8ba9aab424282e742467fa7",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-A-mixed-001/rank0.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-A-mixed-001/rank1-unit-final.json": "07f24136767af93bf25ea58ee59e8625565eacfad6cd7248e36977b261c6df33",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-A-mixed-001/rank1-unit-start.json": "07f24136767af93bf25ea58ee59e8625565eacfad6cd7248e36977b261c6df33",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-A-mixed-001/raw-results.jsonl": "3876a89646246a2938ff27733de6d9085e0f561bcd5d31a356553f74108f83ab",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-A-mixed-001/result.json": "8d0ed65d8204386522c06b50262324533eb83393ec16435a4a9778b8d8c877f1",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-A-mixed-001/run.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-A-mixed-001/sanity-post.json": "2531ba80597f9ebd04c3a6c8ef17dfdc3d043959e0f53999b8dd22592d683b76",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-A-mixed-001/sanity-pre.json": "ba0f6075b09e1a3d26e568a15053fcdcd3be625bb050c2101a975feb4ee3be30",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-A-mixed-001/server.log": "0329c9a8bff6c39b8869e8b37d706957f489f41f4ab3a634110b3b92ee765cf3",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-A-mixed-001/warmups.json": "ab785b3ad5eeea981d438af26d306ece13f459931d20dce425e3ef7fece795e9",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001/arm-result.json": "7ecbc7c57b4e3eba1ee648aa4ca49fad78327975121ff78aa8c84ae612d5cf14",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001/config.json": "aae84cc229a0d35ca309ee93c134e5902ce4e412e205233c1033b45daf08260e",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001/events.jsonl": "1640e19a8de763e8a879845f561f10920f7b2424f2b6ab74bf9c915c021cf598",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001/frozen-SHA256SUMS": "0635895ae352cd712ab02b5072265ccbd163a85ea62469855eac5399bd0568e5",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001/k2-after.json": "afd9219dc0505b120bcbb5001e5824d0934806fce1ecbd24a5a737cec484df53",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001/k2-before.json": "392097a6c7a88fe93a22a0c68203989dc3c9ec4d145ced98fb2373df2cbd465f",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001/k2-off-status.json": "7e4f75f1244a42ea07696ca6912f5acf270315a13494088ada58cbf947136265",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001/k2-off.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001/k2-off.stdout": "797d3627db60fec6db8d3a00a5f71c62423149dbe08b9b68acf69d607047c224",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001/k2-prelaunch.json": "d4c6855634801d00d871420a5cd33965417e117359e87d6fed2af9d72aa038d7",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001/launch-count.txt": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001/load.json": "3d977ecb32f2f3b06d83513b34325bb1333ebc717a83df1fb17650c2748308eb",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001/quality.json": "a0bdc5beeb316f38485a6aec0cb2992f26ce3a20e683c9b8485d27fa073c65de",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001/rank0-raw-results.jsonl": "285d7850bcb63ab2a4d845f257e1b9f036d12a4093cf806e3a6f699c15a60e0e",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001/rank0-start.txt": "dc3ef649db5127fcf38abfc2a29afd2db03e95988efeb2f8031adeb8b00b82ff",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001/rank0-unit-final.json": "f6cfe01204945ff9b930098996c69186a2ba6617d17756e2a7295a7f5e259cff",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001/rank0-unit-start.json": "abb0cad6b6b126c9cb889e0e87a6a4846ff41d4d98e50b4c6f4d96936addadba",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001/rank0.log": "e627f1d581b2ccfd4de80bbf21537029d929f8f57ebe49b724bb3aec54cfb883",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001/rank1-start.txt": "7d355507e905890a9d09d618c127dd425f865e4124da681a6412d9baa94557cc",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001/rank1-unit-final.json": "f6cfe01204945ff9b930098996c69186a2ba6617d17756e2a7295a7f5e259cff",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001/rank1-unit-start.json": "26e27ebad35e6066a89e8097123f1a21ca0ef5d832866cee43682e44f1647fb4",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001/raw-results.jsonl": "285d7850bcb63ab2a4d845f257e1b9f036d12a4093cf806e3a6f699c15a60e0e",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001/result.json": "2dc919c9cee02c71e42861ae01233ac32023e4f541758701e25b42aa1c9a060e",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001/run.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001/sanity-post.json": "b25312d81dbf03e5e5ef9aef3ac1b0f1fda1eefcc76476e143062bb8427dcc47",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001/sanity-pre.json": "52f68730528d62c4538cb2dddba819fb0ad0aa63370d44bb2d26a4edeeeffa26",
+    "/home/funboy/.local/state/strixhalomimo26/windows/perf-baseline-001-B-original-001/warmups.json": "a4dde9524d3a3d4a243d2c6c7bf0192e04648f07dec529e41e54ba22af3ba9ab"
+  },
+  "limits": [
+    "A true first-token timestamp unavailable; do not derive it from native timings.",
+    "B client TTFT absent for offline generate; engine scheduled-to-first is not pure prefill.",
+    "A natural sanity used nonstream chat, not the defective SSE collector; no full token traces retained for performance sanity.",
+    "Original A collector source bytes missing; current edited collector is not substituted as frozen source.",
+    "Resource snapshots do not prove absence of all concurrent work or thermal throttling; no new telemetry fabricated.",
+    "Before/delta GiB values in the historical confirmation attribution lack supporting raw receipts.",
+    "Native decode comparison is engine first-to-last throughput, not client ITL or pure GPU kernel performance."
+  ],
+  "next_experiment_proposed_not_executed": "Valutazione separata della qualità su compiti realistici, usando l’originale come riferimento e preregistrando validator e sorgenti completi prima di qualunque futura esecuzione."
+}
